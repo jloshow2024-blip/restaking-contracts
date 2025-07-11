@@ -15,11 +15,13 @@ import {
   eEthereumNetwork,
   eExsatNetwork,
   eGoatNetwork,
+  eHSKNetwork,
   eHemiNetwork,
   eIoTeXNetwork,
   eMantleNetwork,
   eMerlinNetwork,
   eModeNetwork,
+  ePlumeNetwork,
   eRootstockNetwork,
   eScrollNetwork,
   eZKSyncNetwork,
@@ -528,6 +530,26 @@ export const Configs: IConfiguration = {
         withdrawalDelay: 180,
       },
     },
+    [ePlumeNetwork.plumeTestnet]: {
+      WPLUME: {
+        tokenAddress: '0xC1FD14775c8665B31c7154074f537338774351EB',
+        tokenName: 'Wrapped Plume',
+        tokenSymbol: 'WPLUME',
+        maxPerDeposit: '100000000000000000000',
+        maxDeposits: '500000000000000000000',
+        withdrawalDelay: 180,
+      },
+    },
+    [eHSKNetwork.hskTestnet]: {
+      WHSK: {
+        tokenAddress: '0xCA8aAceEC5Db1e91B9Ed3a344bA026c4a2B3ebF6',
+        tokenName: 'Wrapped HSK',
+        tokenSymbol: 'WHSK',
+        maxPerDeposit: '100000000000000000000',
+        maxDeposits: '500000000000000000000',
+        withdrawalDelay: 180,
+      },
+    },
     [eEthereumNetwork.main]: {
       FBTC: {
         tokenAddress: '0xC96dE26018A54D51c097160568752c4E3BD6C364',
@@ -895,6 +917,14 @@ export const Configs: IConfiguration = {
         tokenSymbol: 'bfBTC',
         maxPerDeposit: '50000000000',
         maxDeposits: '200000000000',
+        withdrawalDelay: 604800,
+      },
+      suBTC: {
+        tokenAddress: '0xe85411c030fb32a9d8b14bbbc6cb19417391f711',
+        tokenName: 'suBTC',
+        tokenSymbol: 'suBTC',
+        maxPerDeposit: '200000000000000000000',
+        maxDeposits: '1000000000000000000000',
         withdrawalDelay: 604800,
       },
     },
@@ -1427,6 +1457,14 @@ export const Configs: IConfiguration = {
         maxDeposits: '1000000000000000000000',
         withdrawalDelay: 604800,
       },
+      uniBTC: {
+        tokenAddress: '0xd3c8da379d71a33bfee8875f87ac2748beb1d58d',
+        tokenName: 'uniBTC',
+        tokenSymbol: 'uniBTC',
+        maxPerDeposit: '20000000000',
+        maxDeposits: '100000000000',
+        withdrawalDelay: 604800,
+      },
     },
     [eExsatNetwork.exsat]: {
       stBTC: {
@@ -1479,6 +1517,14 @@ export const Configs: IConfiguration = {
         maxDeposits: '60000000000000000000000000',
         withdrawalDelay: 604800,
       },
+      esBTC: {
+        tokenAddress: '0xaFB068838136358CFa6B54BEa580B86DF70BBA7f',
+        tokenName: 'exSat Staking BTC',
+        tokenSymbol: 'esBTC',
+        maxPerDeposit: '200000000000000000000',
+        maxDeposits: '1000000000000000000000',
+        withdrawalDelay: 604800,
+      },
     },
     [eCornNetwork.corn]: {
       YBTC: {
@@ -1497,6 +1543,42 @@ export const Configs: IConfiguration = {
         tokenSymbol: 'WGBTC',
         maxPerDeposit: '100000000000000000000',
         maxDeposits: '500000000000000000000',
+        withdrawalDelay: 604800,
+      },
+      esBTC: {
+        tokenAddress: '0xaFB068838136358CFa6B54BEa580B86DF70BBA7f',
+        tokenName: 'exSat Staking BTC',
+        tokenSymbol: 'esBTC',
+        maxPerDeposit: '500000000000000000000',
+        maxDeposits: '1500000000000000000000',
+        withdrawalDelay: 604800,
+      },
+      uBTC: {
+        tokenAddress: '0x78E26E8b953C7c78A58d69d8B9A91745C2BbB258',
+        tokenName: 'uBTC',
+        tokenSymbol: 'uBTC',
+        maxPerDeposit: '200000000000000000000',
+        maxDeposits: '1000000000000000000000',
+        withdrawalDelay: 604800,
+      },
+    },
+    [ePlumeNetwork.plume]: {
+      esBTC: {
+        tokenAddress: '0xaFB068838136358CFa6B54BEa580B86DF70BBA7f',
+        tokenName: 'exSat Staking BTC',
+        tokenSymbol: 'esBTC',
+        maxPerDeposit: '200000000000000000000',
+        maxDeposits: '1000000000000000000000',
+        withdrawalDelay: 604800,
+      },
+    },
+    [eHSKNetwork.hsk]: {
+      WHSK: {
+        tokenAddress: '0xB210D2120d57b758EE163cFfb43e73728c471Cf1',
+        tokenName: 'Wrapped HSK',
+        tokenSymbol: 'WHSK',
+        maxPerDeposit: '30000000000000000000000000',
+        maxDeposits: '150000000000000000000000000',
         withdrawalDelay: 604800,
       },
     },
@@ -1524,6 +1606,8 @@ export const Configs: IConfiguration = {
     [eExsatNetwork.exsatTestnet]: 60,
     [eHemiNetwork.hemiTestnet]: 60,
     [eCornNetwork.cornTestnet]: 60,
+    [ePlumeNetwork.plumeTestnet]: 60,
+    [eHSKNetwork.hskTestnet]: 60,
     [eEthereumNetwork.main]: 259200,
     [eArbitrumNetwork.arbitrum]: 259200,
     [eBounceBitNetwork.bb]: 604800,
@@ -1546,6 +1630,8 @@ export const Configs: IConfiguration = {
     [eHemiNetwork.hemi]: 259200,
     [eCornNetwork.corn]: 259200,
     [eGoatNetwork.goat]: 259200,
+    [ePlumeNetwork.plume]: 259200,
+    [eHSKNetwork.hsk]: 259200,
   },
   StrategyManagerPausedStatus: {
     [eEthereumNetwork.sepolia]: 0,
@@ -1570,6 +1656,8 @@ export const Configs: IConfiguration = {
     [eExsatNetwork.exsatTestnet]: 0,
     [eHemiNetwork.hemiTestnet]: 0,
     [eCornNetwork.cornTestnet]: 0,
+    [ePlumeNetwork.plumeTestnet]: 0,
+    [eHSKNetwork.hskTestnet]: 0,
     [eEthereumNetwork.main]: 0,
     [eArbitrumNetwork.arbitrum]: 0,
     [eBounceBitNetwork.bb]: 0,
@@ -1592,6 +1680,8 @@ export const Configs: IConfiguration = {
     [eHemiNetwork.hemi]: 0,
     [eCornNetwork.corn]: 0,
     [eGoatNetwork.goat]: 0,
+    [ePlumeNetwork.plume]: 0,
+    [eHSKNetwork.hsk]: 0,
   },
   DelegationManagerPausedStatus: {
     [eEthereumNetwork.sepolia]: 1, // pause new delegation
@@ -1616,6 +1706,8 @@ export const Configs: IConfiguration = {
     [eExsatNetwork.exsatTestnet]: 1,
     [eHemiNetwork.hemiTestnet]: 1,
     [eCornNetwork.cornTestnet]: 1,
+    [ePlumeNetwork.plumeTestnet]: 1,
+    [eHSKNetwork.hskTestnet]: 1,
     [eEthereumNetwork.main]: 1,
     [eArbitrumNetwork.arbitrum]: 1,
     [eBounceBitNetwork.bb]: 1,
@@ -1638,6 +1730,8 @@ export const Configs: IConfiguration = {
     [eHemiNetwork.hemi]: 1,
     [eCornNetwork.corn]: 1,
     [eGoatNetwork.goat]: 1,
+    [ePlumeNetwork.plume]: 1,
+    [eHSKNetwork.hsk]: 1,
   },
   SlasherPausedStatus: {
     [eEthereumNetwork.sepolia]:
@@ -1684,6 +1778,10 @@ export const Configs: IConfiguration = {
       '115792089237316195423570985008687907853269984665640564039457584007913129639935',
     [eCornNetwork.cornTestnet]:
       '115792089237316195423570985008687907853269984665640564039457584007913129639935',
+    [ePlumeNetwork.plumeTestnet]:
+      '115792089237316195423570985008687907853269984665640564039457584007913129639935',
+    [eHSKNetwork.hskTestnet]:
+      '115792089237316195423570985008687907853269984665640564039457584007913129639935',
     [eEthereumNetwork.main]:
       '115792089237316195423570985008687907853269984665640564039457584007913129639935',
     [eArbitrumNetwork.arbitrum]:
@@ -1728,6 +1826,10 @@ export const Configs: IConfiguration = {
       '115792089237316195423570985008687907853269984665640564039457584007913129639935',
     [eGoatNetwork.goat]:
       '115792089237316195423570985008687907853269984665640564039457584007913129639935',
+    [ePlumeNetwork.plume]:
+      '115792089237316195423570985008687907853269984665640564039457584007913129639935',
+    [eHSKNetwork.hsk]:
+      '115792089237316195423570985008687907853269984665640564039457584007913129639935',
   },
   RewardsDuration: {
     [eBounceBitNetwork.bbTestnet]: 3600,
@@ -1756,6 +1858,8 @@ export const Configs: IConfiguration = {
     [eExsatNetwork.exsatTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eHemiNetwork.hemiTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eCornNetwork.cornTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
+    [ePlumeNetwork.plumeTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
+    [eHSKNetwork.hskTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eEthereumNetwork.main]: '0xEE033Faad50753828275BF95cc191986599396DF',
     [eArbitrumNetwork.arbitrum]: '0x154EcCd879a76ca5500Cb8EE7dd5c079e8a6e966',
     [eBounceBitNetwork.bb]: '0x1297d797aC69da9Bd6260E5D932a4bB645b0cB69',
@@ -1778,6 +1882,8 @@ export const Configs: IConfiguration = {
     [eHemiNetwork.hemi]: '0x154eccd879a76ca5500cb8ee7dd5c079e8a6e966',
     [eCornNetwork.corn]: '0x016a224498fe3b77c87e0081F8632BCdF359387A',
     [eGoatNetwork.goat]: '0x1ecBb457999Ea649972b0445dBF54e6D1A640388',
+    [ePlumeNetwork.plume]: '0xa981698EcBF3E7868bc15905fafCF9302d9AdD30',
+    [eHSKNetwork.hsk]: '0x016a224498fe3b77c87e0081F8632BCdF359387A',
   },
   WhiteLister: {
     [eEthereumNetwork.sepolia]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
@@ -1802,6 +1908,8 @@ export const Configs: IConfiguration = {
     [eExsatNetwork.exsatTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eHemiNetwork.hemiTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eCornNetwork.cornTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
+    [ePlumeNetwork.plumeTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
+    [eHSKNetwork.hskTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eEthereumNetwork.main]: '0xa4a968Ad2F4C9Ec3396BA792d16aBE1F9Eec7E27',
     [eArbitrumNetwork.arbitrum]: '0x2BbE45C3af8185fe54811705b9072C6dB71B9368',
     [eBounceBitNetwork.bb]: '0x1B713049ea6d4490392687B62acaF731cD3e34C6',
@@ -1824,6 +1932,8 @@ export const Configs: IConfiguration = {
     [eHemiNetwork.hemi]: '0x2bbe45c3af8185fe54811705b9072c6db71b9368',
     [eCornNetwork.corn]: '0x9c39D12fEEA65BC1b4Cedc537943C6A8a539F349',
     [eGoatNetwork.goat]: '0x6B606e88019eDd91D756D254A1040288b7D19322',
+    [ePlumeNetwork.plume]: '0x3ce40C792c29c1E858AB24f943e1ABF637760dA4',
+    [eHSKNetwork.hsk]: '0x2E6656A136f532134B970A666cD17B938B051095',
   },
   Pauser: {
     [eEthereumNetwork.sepolia]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
@@ -1848,6 +1958,8 @@ export const Configs: IConfiguration = {
     [eExsatNetwork.exsatTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eHemiNetwork.hemiTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eCornNetwork.cornTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
+    [ePlumeNetwork.plumeTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
+    [eHSKNetwork.hskTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eEthereumNetwork.main]: '0x6bDd40DCcEa8eB852d26981Dbe6D890f3Ad3D657',
     [eArbitrumNetwork.arbitrum]: '0xa64DC4680698515c7dbB5499F5417B056BF20F5B',
     [eBounceBitNetwork.bb]: '0x3f31a0Fa55d605286176500017CCd49bcc79A1e8',
@@ -1870,6 +1982,8 @@ export const Configs: IConfiguration = {
     [eHemiNetwork.hemi]: '0xa64dc4680698515c7dbb5499f5417b056bf20f5b',
     [eCornNetwork.corn]: '0xF7f77e30FACB9AB9E51F3355A03754B77883Af1C',
     [eGoatNetwork.goat]: '0x6B77852e19fA8b08e1d62D6a4004A89B3Ee54CF0',
+    [ePlumeNetwork.plume]: '0x050345EeDBc0c7DC71dB9A0C12fed59BB90A9d60',
+    [eHSKNetwork.hsk]: '0xF7f77e30FACB9AB9E51F3355A03754B77883Af1C',
   },
   Unpauser: {
     [eEthereumNetwork.sepolia]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
@@ -1894,6 +2008,8 @@ export const Configs: IConfiguration = {
     [eExsatNetwork.exsatTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eHemiNetwork.hemiTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eCornNetwork.cornTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
+    [ePlumeNetwork.plumeTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
+    [eHSKNetwork.hskTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',
     [eEthereumNetwork.main]: '0xE08b4A90b0Ba85d0b7EB001225Acb49728d69B6A',
     [eArbitrumNetwork.arbitrum]: '0xcd81C0929957a960a6Ee8d5DB6fA928BEcdFEBCB',
     [eBounceBitNetwork.bb]: '0xBA932f31e1f7641f5E1CB8640eDd409DF73636ce',
@@ -1916,6 +2032,8 @@ export const Configs: IConfiguration = {
     [eHemiNetwork.hemi]: '0xcd81c0929957a960a6ee8d5db6fa928becdfebcb',
     [eCornNetwork.corn]: '0x5bd2b52bd178df21e5949c8C70cbEED07885d640',
     [eGoatNetwork.goat]: '0x749A99acBD79868B48A084EF77B20CA6D1a724a4',
+    [ePlumeNetwork.plume]: '0x07De48Cb6e3722F1EbC91A3C43f8E3b1257D8010',
+    [eHSKNetwork.hsk]: '0x5bd2b52bd178df21e5949c8C70cbEED07885d640',
   },
   Operator: {
     [eBounceBitNetwork.bbTestnet]: '0xcbeD65Db7E177D4875dDF5B67E13326A43a7B03f',

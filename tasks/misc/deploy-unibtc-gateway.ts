@@ -39,8 +39,8 @@ task(`deploy-unibtc-gateway`, `Deploys the UniBTCGateway contract`).setAction(as
   // const uniBTCVaultAddress = '0x7b502746df19d64Cd824Ca0224287d06bae31DA3';
 
   // mainnet
-  const uniBTCAddress = '0x93919784C523f39CACaa98Ee0a9d96c3F32b593e';
-  const uniBTCVaultAddress = '0xF9775085d726E782E83585033B58606f7731AB18';
+  const uniBTCAddress = '0xd3C8Da379d71A33BFEe8875F87AC2748beb1D58d';
+  const uniBTCVaultAddress = '0x3376eBCa0A85fC8d791b1001A571c41FDd61514A';
 
   const { address: strategyAddress } = await hre.deployments.get(`uniBTC${STRATEGY_PROXY_ID}`);
   const { address: strategyManagerAddress } = await hre.deployments.get(STRATEGY_MANAGER_PROXY_ID);

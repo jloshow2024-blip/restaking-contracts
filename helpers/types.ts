@@ -24,7 +24,9 @@ export type eNetwork =
   | eExsatNetwork
   | eHemiNetwork
   | eGoatNetwork
-  | eCornNetwork;
+  | eCornNetwork
+  | ePlumeNetwork
+  | eHSKNetwork;
 
 export enum eEthereumNetwork {
   main = 'main',
@@ -142,6 +144,16 @@ export enum eGoatNetwork {
 export enum eCornNetwork {
   corn = 'corn',
   cornTestnet = 'corn-testnet',
+}
+
+export enum ePlumeNetwork {
+  plume = 'plume',
+  plumeTestnet = 'plume-testnet',
+}
+
+export enum eHSKNetwork {
+  hsk = 'hsk',
+  hskTestnet = 'hsk-testnet',
 }
 
 export type tEthereumAddress = string;

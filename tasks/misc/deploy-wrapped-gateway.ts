@@ -34,9 +34,9 @@ task(`deploy-wrapped-gateway`, `Deploys the WrappedTokenGateway contract`).setAc
     const network = (FORK ? FORK : hre.network.name) as eNetwork;
     const owner = getParamPerNetwork(Configs.Owner, network);
 
-    const wrappedTokenAddress = '0xbC10000000000000000000000000000000000000';
+    const wrappedTokenAddress = '0xB210D2120d57b758EE163cFfb43e73728c471Cf1';
 
-    const { address: strategyAddress } = await hre.deployments.get(`WGBTC${STRATEGY_PROXY_ID}`);
+    const { address: strategyAddress } = await hre.deployments.get(`WHSK${STRATEGY_PROXY_ID}`);
     const { address: strategyManagerAddress } = await hre.deployments.get(
       STRATEGY_MANAGER_PROXY_ID
     );

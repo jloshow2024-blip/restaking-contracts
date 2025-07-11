@@ -31,10 +31,12 @@ import {
   eExsatNetwork,
   eGoatNetwork,
   eHemiNetwork,
+  eHSKNetwork,
   eIoTeXNetwork,
   eMantleNetwork,
   eMerlinNetwork,
   eModeNetwork,
+  ePlumeNetwork,
   eRootstockNetwork,
   eScrollNetwork,
   eZetaChainNetwork,
@@ -537,6 +539,42 @@ export default {
         },
       },
     },
+    [ePlumeNetwork.plume]: {
+      ...getCommonNetworkConfig(ePlumeNetwork.plume, 98866),
+      verify: {
+        etherscan: {
+          apiUrl: 'https://explorer.plume.org',
+          apiKey: ETHERSCAN_KEY,
+        },
+      },
+    },
+    [ePlumeNetwork.plumeTestnet]: {
+      ...getCommonNetworkConfig(ePlumeNetwork.plumeTestnet, 98867),
+      verify: {
+        etherscan: {
+          apiUrl: 'https://testnet-explorer.plume.org',
+          apiKey: ETHERSCAN_KEY,
+        },
+      },
+    },
+    [eHSKNetwork.hsk]: {
+      ...getCommonNetworkConfig(eHSKNetwork.hsk, 177),
+      verify: {
+        etherscan: {
+          apiUrl: 'https://hashkey.blockscout.com',
+          apiKey: ETHERSCAN_KEY,
+        },
+      },
+    },
+    [eHSKNetwork.hskTestnet]: {
+      ...getCommonNetworkConfig(eHSKNetwork.hskTestnet, 133),
+      verify: {
+        etherscan: {
+          apiUrl: 'https://testnet-explorer.hsk.xyz',
+          apiKey: ETHERSCAN_KEY,
+        },
+      },
+    },
   },
   namedAccounts: {
     ...DEFAULT_NAMED_ACCOUNTS,
@@ -596,6 +634,10 @@ export default {
       [eGoatNetwork.goatTestnet]: ETHERSCAN_KEY,
       [eCornNetwork.corn]: ETHERSCAN_KEY,
       [eCornNetwork.cornTestnet]: ETHERSCAN_KEY,
+      [ePlumeNetwork.plume]: ETHERSCAN_KEY,
+      [ePlumeNetwork.plumeTestnet]: ETHERSCAN_KEY,
+      [eHSKNetwork.hsk]: ETHERSCAN_KEY,
+      [eHSKNetwork.hskTestnet]: ETHERSCAN_KEY,
     },
     customChains: [
       {
@@ -924,6 +966,38 @@ export default {
         urls: {
           apiURL: 'https://testnet.cornscan.io/api',
           browserURL: 'https://testnet.cornscan.io',
+        },
+      },
+      {
+        network: 'plume',
+        chainId: 98866,
+        urls: {
+          apiURL: 'https://explorer-plume-mainnet-1.t.conduit.xyz/api',
+          browserURL: 'https://explorer.plume.org',
+        },
+      },
+      {
+        network: 'plume-testnet',
+        chainId: 98867,
+        urls: {
+          apiURL: 'https://explorer-plume-testnet-1.t.conduit.xyz/api',
+          browserURL: 'https://testnet-explorer.plume.org',
+        },
+      },
+      {
+        network: 'hsk',
+        chainId: 177,
+        urls: {
+          apiURL: 'https://hashkey.blockscout.com/api',
+          browserURL: 'https://hashkey.blockscout.com/',
+        },
+      },
+      {
+        network: 'hsk-testnet',
+        chainId: 133,
+        urls: {
+          apiURL: 'https://testnet-explorer.hsk.xyz/api',
+          browserURL: 'https://testnet-explorer.hsk.xyz',
         },
       },
     ],

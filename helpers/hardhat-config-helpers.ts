@@ -27,6 +27,8 @@ import {
   eHemiNetwork,
   eGoatNetwork,
   eCornNetwork,
+  ePlumeNetwork,
+  eHSKNetwork,
 } from './types';
 
 require('dotenv').config();
@@ -108,6 +110,10 @@ export const NETWORKS_RPC_URL: iParamsPerNetwork<string> = {
   [eGoatNetwork.goatTestnet]: `https://rpc.testnet3.goat.network`,
   [eCornNetwork.corn]: `https://mainnet.corn-rpc.com`,
   [eCornNetwork.cornTestnet]: `https://testnet.corn-rpc.com`,
+  [ePlumeNetwork.plume]: `https://rpc.plume.org`,
+  [ePlumeNetwork.plumeTestnet]: `https://testnet-rpc.plume.org`,
+  [eHSKNetwork.hsk]: `https://mainnet.hsk.xyz`,
+  [eHSKNetwork.hskTestnet]: `https://testnet.hsk.xyz`,
 };
 
 export const LIVE_NETWORKS: iParamsPerNetwork<boolean> = {
